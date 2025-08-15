@@ -1,0 +1,327 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+body {
+  color: white;
+  background-color: black;
+}
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding-top: 20px;
+  padding-bottom: 90px;
+}
+nav .container ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 49px;
+}
+ul li {
+  padding: 10px 15px;
+  border-radius: 3px;
+  border: none;
+  list-style: none;
+  transition: all 0.1s ease-in-out;
+}
+ul li :hover {
+  background-color: orange;
+  border-radius: 3px;
+  border: none;
+
+  padding: 9px 14px;
+  transform: scale(1.2);
+}
+.btn {
+  background-color: blanchedalmond;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 30px;
+  transition: all 0.3s ease-in-out;
+}
+.btn:hover {
+  background-color: orange;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 30px;
+  transform: rotate(2deg);
+}
+.hero .container {
+  text-align: center;
+}
+.hero .container h6 {
+  padding-bottom: 30px;
+}
+.hero .container h2 {
+  padding-bottom: 20px;
+}
+.hero .container img {
+  padding-bottom: 60px;
+}
+input {
+  margin-top: 30px;
+  padding: 5px 10px;
+  background-color: rgb(48, 24, 24);
+  color: brown;
+}
+.section1 .bolak1 {
+  width: 570px;
+}
+.section1 .bolak1 h2 {
+  padding-bottom: 30px;
+}
+
+.section1 .bolak1 img {
+  width: 100%;
+}
+.section1 .bolak1 p {
+  padding-bottom: 50px;
+}
+.section1 .bolak1 hr {
+  margin-bottom: 65px;
+}
+
+.section1 .bolak1 button {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.section1 .container .bolak2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  width: 618px;
+  margin-bottom: 20px;
+}
+.section1 .container .bolak2 button {
+  margin-bottom: 20px;
+}
+
+.section1 .container .bolak1 img {
+  transition: all 0.3s ease-in-out;
+}
+.section1 .container .bolak1 img:hover {
+  transform: scale(1.1);
+}
+.section1 .container .bolak2 img {
+  transition: all 0.3s ease-in-out;
+}
+.section1 .container .bolak2 img:hover {
+  transform: scale(1.1);
+}
+.hamma {
+  display: flex;
+  padding: 20px 0px;
+  gap: 20px;
+}
+.salom h2 {
+  padding-bottom: 20px;
+}
+.salom p {
+  padding-bottom: 40px;
+}
+.xay h1 {
+  padding-bottom: 20px;
+}
+.xayr .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 70px;
+}
+input {
+  padding: 5px 10px;
+  background-color: aliceblue;
+}
+.foter .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 90px;
+  padding-bottom: 50px;
+}
+h4 {
+  text-align: center;
+  padding-top: 35px;
+  padding-bottom: 30px;
+}
+
+@media (max-width: 767px) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .container {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+  body {
+    color: white;
+    background-color: black;
+  }
+  nav .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding-top: 20px;
+    padding-bottom: 90px;
+    flex-direction: column;
+  }
+  nav .container ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 49px;
+    flex-wrap: wrap;
+    width: 230px;
+    text-align: center;
+  }
+  ul li {
+    padding: 10px 15px;
+    border-radius: 3px;
+    border: none;
+    list-style: none;
+    transition: all 0.1s ease-in-out;
+  }
+  ul li :hover {
+    background-color: orange;
+    border-radius: 3px;
+    border: none;
+
+    padding: 9px 14px;
+    transform: scale(1.2);
+  }
+  .btn {
+    background-color: blanchedalmond;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 30px;
+    transition: all 0.3s ease-in-out;
+  }
+  .btn:hover {
+    background-color: orange;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 30px;
+    transform: rotate(2deg);
+  }
+  .hero .container {
+    text-align: center;
+  }
+  .hero .container h6 {
+    padding-bottom: 30px;
+  }
+  .hero .container h2 {
+    padding-bottom: 20px;
+  }
+  .hero .container img {
+    padding-bottom: 60px;
+  
+  }
+  input {
+    margin-top: 30px;
+    padding: 5px 10px;
+    background-color: rgb(48, 24, 24);
+    color: brown;
+  }
+  .section1 .container .bolak1 {
+    width: 300px;
+    flex-direction: column;
+    text-align: center;
+   
+  }
+  .section1 .bolak1 h2 {
+    padding-bottom: 30px;
+  }
+
+  .section1 .bolak1 img {
+    width: 100%;
+  }
+  .section1 .bolak1 p {
+    padding-bottom: 50px;
+  }
+  .section1 .bolak1 hr {
+    margin-bottom: 65px;
+  }
+
+  .section1 .bolak1 button {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .section1 .container .bolak2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 300px;
+    margin-bottom: 20px;
+    flex-direction: column;
+    text-align: center;
+    
+  }
+  .section1 .container .bolak2 button {
+    margin-bottom: 20px;
+  }
+
+  .section1 .container .bolak1 img {
+    transition: all 0.3s ease-in-out;
+  }
+  .section1 .container .bolak1 img:hover {
+    transform: scale(1.1);
+  }
+  .section1 .container .bolak2 img {
+    transition: all 0.3s ease-in-out;
+  }
+  .section1 .container .bolak2 img:hover {
+    transform: scale(1.1);
+  }
+  .hamma {
+    display: flex;
+    padding: 20px 0px;
+    gap: 20px;
+    flex-direction: column-reverse;
+  }
+  .salom h2 {
+    padding-bottom: 20px;
+  }
+  .salom p {
+    padding-bottom: 40px;
+  }
+  .xay h1 {
+    padding-bottom: 20px;
+  }
+  .xayr .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 70px;
+    flex-direction: column;
+  }
+  input {
+    padding: 5px 10px;
+    background-color: aliceblue;
+  }
+  .foter .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+    padding-bottom: 50px;
+    flex-direction: column;
+  }
+  h4 {
+    text-align: center;
+    padding-top: 35px;
+    padding-bottom: 30px;
+  }
+}
